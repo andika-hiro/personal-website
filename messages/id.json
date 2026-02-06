@@ -1,0 +1,21 @@
+{
+  "HomePage": {
+    "projects":"Bersedia untuk peluang yang baru",
+    "title": "Selamat Datang di MyBrand",
+    "description": "Ini adalah website personal yang dibuat dengan Next.js",
+    "getStarted": "Mulai Sekarang",
+    "jobdesc1":"Fullstack",
+    "jobdesc2":"Engineer",
+    "responsibility":"Membangun aplikasi web yang andal dan scalable. Spesialis dalam <white>React</white>, <white>Next.js</white>, dan <white>Node.js</white> untuk menciptakan pengalaman digital yang mulus dari sisi front-end hingga back-end.",
+    "personalProjects":"Proyek Pribadi",
+    "resume":"Unduh CV"
+  },
+  "Navbar": {
+    "home": "Beranda",
+    "stack": "Stack",
+    "projects": "Proyek",
+    "about": "Tentang",
+    "contact": "Kontak",
+    "resume": "Resume"
+  }
+}

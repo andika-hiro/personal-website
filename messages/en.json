@@ -1,0 +1,21 @@
+{
+  "HomePage": {
+    "projects":"Available for new opportunities",
+    "title": "Welcome to MyBrand",
+    "description": "This is a personal website built with Next.js",
+    "getStarted": "Get Started",
+    "jobdesc1":"Fullstack",
+    "jobdesc2":"Engineer",
+    "responsibility":"Crafting robust and scalable web applications. Specializing in <white>React</white>, <white>Next.js</white>, and <white>Node.js</white> to build seamless digital experiences from front to back.",
+    "personalProjects":"Personal Projects",
+    "resume":"Download CV"
+  },
+  "Navbar": {
+    "home": "Home",
+    "stack": "Stack",
+    "projects": "Projects",
+    "about": "About",
+    "contact": "Contact",
+    "resume": "Resume"
+  }
+}
